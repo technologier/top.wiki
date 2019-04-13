@@ -1,6 +1,6 @@
 In recent times there has been a rapid advancement of technology to make human life all the easier. This is why the use of technology is very prominent at this age. The development of smart devices like smartwatches and smartphones has now enabled people to perform tasks with little or no effort. We are now able to gain access to an incredible amount of information at the swipe of a finger within a few seconds. 
 
-![smart hodinky mobilego](https://pixabay.com/images/id-821558/)
+![Smart Hodinky](https://pixabay.com/photos/smart-watch-apple-technology-style-821565/)
 
 People can now purchase a product online, check their email, transfer funds to their bank account with little to no effort and upload images immediately after taking them. Smartphones and [smart hodinky](https://www.mobilego.sk/eshop/inteligentne-hodinky/inteligentne-hodinky/704.htm) can now send and receive information quickly. People are now provided with instant accessibility that has changed the way people live their day-to-day lives and increased the standard for customer service. Instead of waiting for an agent to help us over the phone, people can now get the required help through live chat options, email, and social media.
 
